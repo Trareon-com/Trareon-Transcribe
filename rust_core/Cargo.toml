@@ -245,7 +245,7 @@ windows-sys = { version = "0.61", features = [
 # generates ergonomic method-call bindings for COM interfaces (needed for
 # client.Start(), cc.GetBuffer(), etc. — windows-sys only exposes raw
 # *mut c_void pointers with no vtable dispatch).
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Media_Audio",
     "Win32_System_Com",
     "Win32_System_Com_StructuredStorage",
